@@ -1,0 +1,1 @@
+* Please visit [here] for UML Diagram!(https://github.com/Katzesama/Journey-Job_Applications_Tracker/tree/main/UML)
