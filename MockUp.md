@@ -1,1 +1,1 @@
-* You can download the MockUp file [here](https://github.com/Katzesama/Journey-Job_Applications_Tracker/tree/main/MockUp) and interact with it(You can see the story flow by interacting with it)!
+* You can download the MockUp file [here](https://github.com/Katzesama/Journey-Job_Applications_Tracker/tree/main/MockUp) and interact with it ---You can see the story flow by interacting with it!
