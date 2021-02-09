@@ -1,1 +1,1 @@
-* [You can download the MockUp file here and interact with it!](https://github.com/Katzesama/Journey-Job_Applications_Tracker/tree/main/MockUp)   
+* You can download the MockUp file [here](https://github.com/Katzesama/Journey-Job_Applications_Tracker/tree/main/MockUp) and interact with it!
